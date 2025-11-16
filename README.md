@@ -1,6 +1,7 @@
 # merged_thread_test
 
-Testing a Flutter FFI plugin on Flutter 3.35.7 compared to Flutter 3.38.1 to point out the https://github.com/flutter/flutter/issues/178548 issue.
+Testing a Flutter FFI plugin on Flutter 3.35.7 compared to Flutter 3.38.1 to point out the https://github.com/flutter/flutter/issues/178548 issue which breaks somehow the use of Hot Reload using `flutter_soloud` plugin in [this](https://github.com/alnitak/flutter_soloud/issues/369) issue.
+
 
 A `NativeCallable` is used to tell the C library to call a Dart `void` function.
 
